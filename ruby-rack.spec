@@ -6,12 +6,12 @@
 Summary:	Modular interface to webservers
 Summary(pl.UTF-8):	Modularny interfejs do serwerów WWW
 Name:		ruby-%{pkgname}
-Version:	3.2.5
-Release:	2
+Version:	3.2.9
+Release:	1
 License:	MIT
 Group:		Development/Libraries
 Source0:	http://rubygems.org/downloads/%{pkgname}-%{version}.gem
-# Source0-md5:	ee7a83d79014045fef1d1ebde76e6d04
+# Source0-md5:	27c21b5d77725b8d1dc81154318c106b
 URL:		https://github.com/rack/rack
 BuildRequires:	rpm-rubyprov
 BuildRequires:	rpmbuild(macros) >= 1.665
